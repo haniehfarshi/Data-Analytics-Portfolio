@@ -4,7 +4,7 @@
 
 ## Overview
 
-I use SQL, Python and Power BI to investigate business questions, check data quality and explain what the results mean for a decision. These seven projects cover IT service performance, insurance charges, retail operations, subscription plans, public health reporting and film revenue.
+I use SQL, Python and Power BI to investigate business questions, check data quality and explain what the results mean for a decision. These eight projects cover regional electronics sales, IT service performance, insurance charges, retail operations, subscription plans, public health reporting and film revenue.
 
 **Where to start** · [SQL and data validation](https://github.com/haniehfarshi/COVID-19-SQL-Analysis#dataset) · [Insurance analytics](https://github.com/haniehfarshi/US-Health-Insurance-Analysis#results) · [Retail operations](https://github.com/haniehfarshi/Coffee-Shop-Sales-Analysis#when-do-customers-spend-the-most)
 
@@ -23,6 +23,7 @@ I focus on how teams define KPIs and compare performance. A useful report makes 
 | 5 | Movie Revenue | Statistical analysis | Comparison of Pearson, Spearman and Kendall correlations across 5,421 films | [GitHub](https://github.com/haniehfarshi/Movie-Correlation-Analysis) | [Heatmap and regression](https://github.com/haniehfarshi/Movie-Correlation-Analysis#results) |
 | 6 | Data Cleaning with Python | Data preparation | Three notebooks covering duplicate orders, contact records and job skill labels | [GitHub](https://github.com/haniehfarshi/Data-Cleaning-with-Python) | [Cleaning results](https://github.com/haniehfarshi/Data-Cleaning-with-Python#projects-at-a-glance) |
 | 7 | IT Service Ticket Dashboard | Service operations | Power BI analysis of ticket volumes, resolution times and SLA performance | [Project](https://github.com/haniehfarshi/Power-BI-Projects/tree/main/IT-Service-Tickets) | [Dashboard](https://github.com/haniehfarshi/Power-BI-Projects/blob/main/IT-Service-Tickets/dashboard.webp) |
+| 8 | US Electronics Sales | Regional sales analysis | Power BI comparison of sales per order, profit and product trends | [Project](https://github.com/haniehfarshi/Power-BI-Projects/tree/main/US-Electronics-Sales) | [Dashboard](https://github.com/haniehfarshi/Power-BI-Projects/blob/main/US-Electronics-Sales/dashboard.webp) |
 
 ## How I approach an analysis
 
