@@ -22,7 +22,7 @@ I focus on how teams define KPIs and compare performance. A useful report makes 
 | 4 | Netflix User Base | Product analytics | Comparison of subscription plans across 2,500 records in ten countries | [GitHub](https://github.com/haniehfarshi/Netflix-Userbase-Analysis) | [Plan mix](https://github.com/haniehfarshi/Netflix-Userbase-Analysis#subscription-mix) |
 | 5 | Movie Revenue | Statistical analysis | Comparison of Pearson, Spearman and Kendall correlations across 5,421 films | [GitHub](https://github.com/haniehfarshi/Movie-Correlation-Analysis) | [Heatmap and regression](https://github.com/haniehfarshi/Movie-Correlation-Analysis#results) |
 | 6 | Data Cleaning with Python | Data preparation | Three notebooks covering duplicate orders, contact records and job skill labels | [GitHub](https://github.com/haniehfarshi/Data-Cleaning-with-Python) | [Cleaning results](https://github.com/haniehfarshi/Data-Cleaning-with-Python#projects-at-a-glance) |
-| 7 | IT Service Ticket Dashboard | Service operations | Power BI analysis of ticket volumes, resolution times and SLA performance | [Project](IT-Service-Tickets/) | [Dashboard](IT-Service-Tickets/dashboard.webp) |
+| 7 | IT Service Ticket Dashboard | Service operations | Power BI analysis of ticket volumes, resolution times and SLA performance | [Project](https://github.com/haniehfarshi/Power-BI-Projects/tree/main/IT-Service-Tickets) | [Dashboard](https://github.com/haniehfarshi/Power-BI-Projects/blob/main/IT-Service-Tickets/dashboard.webp) |
 
 ## How I approach an analysis
 
