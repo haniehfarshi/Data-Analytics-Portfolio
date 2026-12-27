@@ -24,7 +24,7 @@ I focus on how teams define KPIs and compare performance. A useful report makes 
 | 6 | Data Cleaning with Python | Data preparation | Three notebooks covering duplicate orders, contact records and job skill labels | [GitHub](https://github.com/haniehfarshi/Data-Cleaning-with-Python) | [Cleaning results](https://github.com/haniehfarshi/Data-Cleaning-with-Python#projects-at-a-glance) |
 | 7 | IT Service Ticket Dashboard | Service operations | Power BI analysis of ticket volumes, resolution times and SLA performance | [Project](https://github.com/haniehfarshi/Power-BI-Projects/tree/main/IT-Service-Tickets) | [Dashboard](https://github.com/haniehfarshi/Power-BI-Projects/blob/main/IT-Service-Tickets/dashboard.webp) |
 | 8 | US Electronics Sales | Regional sales analysis | Power BI comparison of sales per order, profit and product trends | [Project](https://github.com/haniehfarshi/Power-BI-Projects/tree/main/US-Electronics-Sales) | [Dashboard](https://github.com/haniehfarshi/Power-BI-Projects/blob/main/US-Electronics-Sales/dashboard.webp) |
-| 9 | Hotel Guest Analysis | Synthetic data and AI-assisted analysis | Compared 100 synthetic bookings with 2,000 fictional source records to test how well the sample captured stay length | [GitHub](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis) | [Download dashboard](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/raw/refs/heads/main/dashboard/index.html) |
+| 9 | Hotel Guest Analysis | Synthetic data and AI-assisted analysis | Compared 100 synthetic bookings with 2,000 fictional source records to test how well the sample captured stay length | [GitHub](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis_with_AI) | [Download dashboard](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis_with_AI/raw/refs/heads/main/dashboard/index.html) |
 
 ## Hotel guest analysis
 
@@ -32,7 +32,7 @@ I focus on how teams define KPIs and compare performance. A useful report makes 
 
 Only 43 of 100 synthetic bookings had a checkout date after check-in. Applying the same rule to both datasets, I found a median stay of **21 nights in the sample versus 16 nights in the source**. That five-night gap is why I would check the booking dates and validate the estimate before using it for staffing.
 
-[Generation notebook](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/blob/main/Create_Synthetic_Data_for_AI_Analysis.ipynb) · [Analysis notebook](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/blob/main/Hotel_Guests.ipynb) · [Original ChatGPT prompt](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis#original-chatgpt-prompt) · [Download interactive dashboard](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/raw/refs/heads/main/dashboard/index.html)
+[Generation notebook](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis_with_AI/blob/main/Create_Synthetic_Data_for_AI_Analysis.ipynb) · [Analysis notebook](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis_with_AI/blob/main/Hotel_Guests.ipynb) · [Original ChatGPT prompt](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis_with_AI#original-chatgpt-prompt) · [Download interactive dashboard](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis_with_AI/raw/refs/heads/main/dashboard/index.html)
 
 ## How I approach an analysis
 
