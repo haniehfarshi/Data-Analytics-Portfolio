@@ -4,9 +4,9 @@
 
 ## Overview
 
-I use SQL, Python and Power BI to investigate business questions, check data quality and explain what the results mean for a decision. These eight projects cover regional electronics sales, IT service performance, insurance charges, retail operations, subscription plans, public health reporting and film revenue.
+I use SQL, Python and Power BI to investigate business questions, check data quality and explain what the results mean for a decision. These nine projects cover hotel stays, regional electronics sales, IT service performance, insurance charges, retail operations, subscription plans, public health reporting and film revenue.
 
-**Where to start** · [SQL and data validation](https://github.com/haniehfarshi/COVID-19-SQL-Analysis#dataset) · [Insurance analytics](https://github.com/haniehfarshi/US-Health-Insurance-Analysis#results) · [Retail operations](https://github.com/haniehfarshi/Coffee-Shop-Sales-Analysis#when-do-customers-spend-the-most)
+**Where to start** · [Synthetic data and AI-assisted analysis](#hotel-guest-analysis) · [SQL and data validation](https://github.com/haniehfarshi/COVID-19-SQL-Analysis#dataset) · [Insurance analytics](https://github.com/haniehfarshi/US-Health-Insurance-Analysis#results) · [Retail operations](https://github.com/haniehfarshi/Coffee-Shop-Sales-Analysis#when-do-customers-spend-the-most)
 
 ## Professional focus
 
@@ -24,6 +24,15 @@ I focus on how teams define KPIs and compare performance. A useful report makes 
 | 6 | Data Cleaning with Python | Data preparation | Three notebooks covering duplicate orders, contact records and job skill labels | [GitHub](https://github.com/haniehfarshi/Data-Cleaning-with-Python) | [Cleaning results](https://github.com/haniehfarshi/Data-Cleaning-with-Python#projects-at-a-glance) |
 | 7 | IT Service Ticket Dashboard | Service operations | Power BI analysis of ticket volumes, resolution times and SLA performance | [Project](https://github.com/haniehfarshi/Power-BI-Projects/tree/main/IT-Service-Tickets) | [Dashboard](https://github.com/haniehfarshi/Power-BI-Projects/blob/main/IT-Service-Tickets/dashboard.webp) |
 | 8 | US Electronics Sales | Regional sales analysis | Power BI comparison of sales per order, profit and product trends | [Project](https://github.com/haniehfarshi/Power-BI-Projects/tree/main/US-Electronics-Sales) | [Dashboard](https://github.com/haniehfarshi/Power-BI-Projects/blob/main/US-Electronics-Sales/dashboard.webp) |
+| 9 | Hotel Guest Analysis | Synthetic data and AI-assisted analysis | Compared 100 synthetic bookings with 2,000 fictional source records to test how well the sample captured stay length | [GitHub](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis) | [Download dashboard](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/raw/refs/heads/main/dashboard/index.html) |
+
+## Hotel guest analysis
+
+**Would a synthetic sample give hotel planners the same estimate of a typical stay?** I used Synthetic Data Vault (SDV) to generate bookings, then used ChatGPT to help build a Python notebook and an interactive dashboard.
+
+Only 43 of 100 synthetic bookings had a checkout date after check-in. Applying the same rule to both datasets, I found a median stay of **21 nights in the sample versus 16 nights in the source**. That five-night gap is why I would check the booking dates and validate the estimate before using it for staffing.
+
+[Generation notebook](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/blob/main/Create_Synthetic_Data_for_AI_Analysis.ipynb) · [Analysis notebook](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/blob/main/Hotel_Guests.ipynb) · [Original ChatGPT prompt](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis#original-chatgpt-prompt) · [Download interactive dashboard](https://github.com/haniehfarshi/Hotel-Guest-Synthetic-Data-Analysis/raw/refs/heads/main/dashboard/index.html)
 
 ## How I approach an analysis
 
@@ -37,6 +46,6 @@ I focus on how teams define KPIs and compare performance. A useful report makes 
 ## Technical skills
 
 - **SQL Server** · Joins, aggregations, window functions, common table expressions, temporary tables and views
-- **Python** · pandas, NumPy, Jupyter, data profiling, text cleaning and exploratory analysis
+- **Python** · pandas, NumPy, Jupyter, Synthetic Data Vault (SDV), data profiling, text cleaning and exploratory analysis
 - **Visualization** · Matplotlib, Seaborn and Plotly
 - **Business intelligence** · Power BI, DAX, Power Query, Tableau, data modelling and KPI design
